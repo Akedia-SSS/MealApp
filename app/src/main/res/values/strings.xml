@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">MealApp</string>
+
+    <!-- Home -->
+    <string name="title_home">Daftar Makanan</string>
+    <string name="menu_search">Cari</string>
+
+    <!-- Search -->
+    <string name="title_search">Cari Makanan</string>
+    <string name="hint_search">Masukkan nama makanan...</string>
+    <string name="btn_search">Cari</string>
+    <string name="data_not_found">Data tidak ditemukan</string>
+
+    <!-- Detail -->
+    <string name="title_detail">Detail Makanan</string>
+    <string name="label_category">Kategori</string>
+    <string name="label_area">Asal Negara</string>
+    <string name="label_instructions">Instruksi Memasak</string>
+    <string name="btn_watch_video">Tonton di YouTube</string>
+    <string name="video_not_available">Video tidak tersedia untuk menu ini</string>
+
+    <!-- Umum -->
+    <string name="error_title">Terjadi Kesalahan</string>
+    <string name="error_network">Tidak dapat terhubung ke server. Periksa koneksi internet Anda.</string>
+    <string name="ok">OK</string>
+    <string name="loading">Memuat data...</string>
+</resources>
